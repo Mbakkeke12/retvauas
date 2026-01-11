@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322223501862",
+    "project_id": "bookanime-f2137",
+    "storage_bucket": "bookanime-f2137.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322223501862:android:5f2cd3859101dc1f3a2ce7",
+        "android_client_info": {
+          "package_name": "com.example.bookanime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8uHQs2mnuK_cfvYs-CizUyb5M7jh3aBg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
